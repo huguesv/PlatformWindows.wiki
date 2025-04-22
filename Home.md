@@ -17,4 +17,4 @@ Welcome to the PlatformWindows wiki!
 
 ## Upload to NuGet
 
-1. Upload `bin\Release\Woohoo.Security.Cryptography\Woohoo.Security.Cryptography.*.nupkg` to [https://www.nuget.org/packages/Woohoo.Platform.Windows](https://www.nuget.org/packages/Woohoo.Platform.Windows).
+1. Upload `bin\Release\Woohoo.Platform.Windows\Woohoo.Platform.Windows.*.nupkg` to [https://www.nuget.org/packages/Woohoo.Platform.Windows](https://www.nuget.org/packages/Woohoo.Platform.Windows).
